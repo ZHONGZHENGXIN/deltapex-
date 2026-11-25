@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://render.com/schema/render.yaml.json
+services:
+  - type: web
+    name: deltapex-trading
+    runtime: static
+    repo: https://github.com/ZHONGZHENGXIN/deltapex-
+    branch: main
+    autoDeployTrigger: commit
+    buildCommand: bun install --frozen-lockfile --ignore-scripts && bun run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: BUN_VERSION
+        value: "1.4.5"
+      - key: NODE_VERSION
+        value: "22"
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
