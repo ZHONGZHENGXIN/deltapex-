@@ -37,7 +37,7 @@ const NAV_LINKS = [
 const PROPRIETARY_LINKS = [
   {
     name: "Options Laboratory",
-    href: "https://options-laboratory.zeabur.app",
+    href: "https://options-laboratory.onrender.com",
     icon: <FlaskConical size={18} />,
     desc: "期权策略实验室"
   }
